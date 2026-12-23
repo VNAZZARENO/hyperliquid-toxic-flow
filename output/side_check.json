@@ -1,0 +1,150 @@
+{
+ "agree": 13,
+ "disagree": 0,
+ "not_found": 5,
+ "rows": [
+  {
+   "coin": "BTC",
+   "tid": 482611505381711,
+   "role": "aggressor",
+   "crossed": true,
+   "side": "B",
+   "hash_zero": false,
+   "dir": "Open Long",
+   "twapId": null,
+   "liquidation": false
+  },
+  {
+   "coin": "BTC",
+   "tid": 482611505381711,
+   "role": "passive",
+   "crossed": false,
+   "side": "A",
+   "hash_zero": false,
+   "dir": "Open Short",
+   "twapId": null,
+   "liquidation": false
+  },
+  {
+   "coin": "BTC",
+   "tid": 582155860083867,
+   "role": "aggressor",
+   "crossed": true,
+   "side": "B",
+   "hash_zero": false,
+   "dir": "Open Long",
+   "twapId": null,
+   "liquidation": false
+  },
+  {
+   "coin": "BTC",
+   "tid": 672179112499826,
+   "role": "passive",
+   "crossed": false,
+   "side": "A",
+   "hash_zero": false,
+   "dir": "Open Short",
+   "twapId": null,
+   "liquidation": false
+  },
+  {
+   "coin": "HYPE",
+   "tid": 378620781135974,
+   "role": "aggressor",
+   "crossed": true,
+   "side": "B",
+   "hash_zero": false,
+   "dir": "Open Long",
+   "twapId": null,
+   "liquidation": false
+  },
+  {
+   "coin": "HYPE",
+   "tid": 378620781135974,
+   "role": "passive",
+   "crossed": false,
+   "side": "A",
+   "hash_zero": false,
+   "dir": "Close Long",
+   "twapId": null,
+   "liquidation": false
+  },
+  {
+   "coin": "HYPE",
+   "tid": 910344894565311,
+   "role": "passive",
+   "crossed": false,
+   "side": "A",
+   "hash_zero": false,
+   "dir": "Close Long",
+   "twapId": null,
+   "liquidation": false
+  },
+  {
+   "coin": "HYPE",
+   "tid": 348110864510697,
+   "role": "passive",
+   "crossed": false,
+   "side": "B",
+   "hash_zero": true,
+   "dir": "Open Long",
+   "twapId": null,
+   "liquidation": false
+  },
+  {
+   "coin": "AAVE",
+   "tid": 873524239419297,
+   "role": "aggressor",
+   "crossed": true,
+   "side": "A",
+   "hash_zero": false,
+   "dir": "Close Long",
+   "twapId": null,
+   "liquidation": false
+  },
+  {
+   "coin": "AAVE",
+   "tid": 873524239419297,
+   "role": "passive",
+   "crossed": false,
+   "side": "B",
+   "hash_zero": false,
+   "dir": "Open Long",
+   "twapId": null,
+   "liquidation": false
+  },
+  {
+   "coin": "AAVE",
+   "tid": 212005422796267,
+   "role": "passive",
+   "crossed": false,
+   "side": "A",
+   "hash_zero": true,
+   "dir": "Close Long",
+   "twapId": null,
+   "liquidation": false
+  },
+  {
+   "coin": "AAVE",
+   "tid": 900296800175206,
+   "role": "aggressor",
+   "crossed": true,
+   "side": "A",
+   "hash_zero": false,
+   "dir": "Close Long",
+   "twapId": null,
+   "liquidation": false
+  },
+  {
+   "coin": "AAVE",
+   "tid": 778170961547573,
+   "role": "aggressor",
+   "crossed": true,
+   "side": "A",
+   "hash_zero": false,
+   "dir": "Open Short",
+   "twapId": null,
+   "liquidation": false
+  }
+ ]
+}

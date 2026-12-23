@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+numba
+pyarrow
+websockets
+pytest
+playwright
+pillow
+fsspec
+aiohttp

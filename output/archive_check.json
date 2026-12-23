@@ -1,0 +1,70 @@
+{
+ "day": "2026-12-20",
+ "addresses": 12,
+ "fills": 1372,
+ "identical": 11,
+ "beyond_api_depth": 1,
+ "rows": [
+  {
+   "api": 60,
+   "archive": 60,
+   "identical": true
+  },
+  {
+   "api": 67,
+   "archive": 67,
+   "identical": true
+  },
+  {
+   "api": 155,
+   "archive": 155,
+   "identical": true
+  },
+  {
+   "api": 90,
+   "archive": 90,
+   "identical": true
+  },
+  {
+   "api": 228,
+   "archive": 228,
+   "identical": true
+  },
+  {
+   "api": 147,
+   "archive": 147,
+   "identical": true
+  },
+  {
+   "api": 133,
+   "archive": 133,
+   "identical": true
+  },
+  {
+   "api": 68,
+   "archive": 68,
+   "identical": true
+  },
+  {
+   "api": 63,
+   "archive": 63,
+   "identical": true
+  },
+  {
+   "api": 0,
+   "archive": 139,
+   "identical": null,
+   "earliest_served": 1797985549592
+  },
+  {
+   "api": 52,
+   "archive": 52,
+   "identical": true
+  },
+  {
+   "api": 170,
+   "archive": 170,
+   "identical": true
+  }
+ ]
+}

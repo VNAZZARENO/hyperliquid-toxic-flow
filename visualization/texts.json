@@ -1,0 +1,5 @@
+{"title": [["Yesterday's ", 0], ["costliest fifth", 1], [" costs money again", 0]], "size": 43,
+ "blocks": {
+ "__VIS__": "About {100*vis['visible_at_share5']['mean']/vis['identity_at_share5']['mean']:.0f}% of the value survives when names are hidden. The two carry different information: once the visible features are removed, the costliest fifth still costs {s(vis['widen_residual']['mean'])} bp more.",
+ "__VERDICT__": "The ranking separates groups, holds from one day to the next, and is worth {s(rf['mean'], 1)} bp on the remaining flow. That takes the average trade from a loss to about break-even, before maker fees.",
+ "__LIVE__": "The verdict stays provisional until five pairs of days are recorded, on 28 December."}}

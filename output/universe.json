@@ -1,0 +1,55 @@
+{
+ "asof_ms": 1798019777884,
+ "rule": "ranks by 24 h notional",
+ "n_listed": 177,
+ "coins": [
+  {
+   "coin": "BTC",
+   "rank": 1,
+   "day_ntl_usd": 4059130025,
+   "group": "liquid"
+  },
+  {
+   "coin": "ZEC",
+   "rank": 2,
+   "day_ntl_usd": 1329492679,
+   "group": "liquid"
+  },
+  {
+   "coin": "ETH",
+   "rank": 3,
+   "day_ntl_usd": 1078510577,
+   "group": "liquid"
+  },
+  {
+   "coin": "HYPE",
+   "rank": 4,
+   "day_ntl_usd": 424378160,
+   "group": "liquid"
+  },
+  {
+   "coin": "INIT",
+   "rank": 15,
+   "day_ntl_usd": 14784916,
+   "group": "thin"
+  },
+  {
+   "coin": "AAVE",
+   "rank": 20,
+   "day_ntl_usd": 8129084,
+   "group": "thin"
+  },
+  {
+   "coin": "ALGO",
+   "rank": 25,
+   "day_ntl_usd": 4666394,
+   "group": "thin"
+  },
+  {
+   "coin": "AVAX",
+   "rank": 30,
+   "day_ntl_usd": 3157534,
+   "group": "thin"
+  }
+ ]
+}

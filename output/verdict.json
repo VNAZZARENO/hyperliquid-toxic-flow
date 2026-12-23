@@ -1,0 +1,69 @@
+{
+ "verdict": "CONDITIONAL",
+ "provisional": true,
+ "archive_pairs": 28,
+ "live_pairs": 0,
+ "live_hours": 1.5606952777777778,
+ "criteria": {
+  "K1": {
+   "rule": "Spearman >= 0.10, lower bound > 0, placebo p < 0.01",
+   "value": 0.11466455378265732,
+   "ci": [
+    0.09334467696494553,
+    0.13010634070602387
+   ],
+   "p": 0.001996007984031936,
+   "passed": true
+  },
+  "K2": {
+   "rule": "widening >= 1.0 bp, lower bound > 0",
+   "value": 1.6101258442898057,
+   "ci": [
+    1.464943780650914,
+    1.7303006755827657
+   ],
+   "passed": true
+  },
+  "K3": {
+   "rule": "refusal gains >= 0.25 bp, lower bound > 0",
+   "value": 0.7028435998366003,
+   "ci": [
+    0.6321872442015188,
+    0.7502446694406082
+   ],
+   "passed": true
+  },
+  "K4": {
+   "rule": "widening > 0 at 1 min (lower bound too) and > 0 at 5 min",
+   "value": [
+    1.4155486984082306,
+    1.136134896421535
+   ],
+   "ci": [
+    [
+     1.3083879946579162,
+     1.5676983664916604
+    ],
+    [
+     0.8221849310040836,
+     1.4550326134708516
+    ]
+   ],
+   "passed": true
+  },
+  "K5": {
+   "rule": "widening > 0 on every pair of days, lower bound of the mean > 0",
+   "value": [
+    28,
+    28
+   ],
+   "live": [],
+   "ci": [
+    1.464943780650914,
+    1.7303006755827657
+   ],
+   "passed": true
+  }
+ },
+ "minimum_detectable_widening": 0.14267765711077848
+}
