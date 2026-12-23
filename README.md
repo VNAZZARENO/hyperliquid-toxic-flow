@@ -3,9 +3,7 @@
 Can a market maker rank its counterparties by what they cost after the trade, and does the ranking hold the next day? Hyperliquid publishes
 both addresses of every trade, which makes the question measurable.
 
-![Counterparties ranked by yesterday's cost, measured the next day](output/poster.png)
-
-The animated version is in [`output/clip.mp4`](output/clip.mp4).
+<p align="center"><a href="output/clip.mp4"><img src="output/clip.gif" width="640" alt="Counterparties ranked by yesterday's cost, measured the next day"></a></p>
 
 **Verdict: CONDITIONAL, provisional.** All five criteria pass on 28 pairs of days from a public archive. GO also requires five pairs of days
 recorded live with the true best bid and offer; that recording ends on 28 December 2026.
@@ -87,3 +85,7 @@ Recorded and archived trades stay local; `main.py fetch` downloads the archive a
 pseudonyms, shown truncated.
 
 The plan (`initial_plan.md`) and the dated deviations (`CHANGELOG.md`) are in French.
+
+---
+
+One of fifteen projects on public data. The others: [vincent.nazzareno.fr](https://vincent.nazzareno.fr/en/#numbers).
